@@ -1,0 +1,9 @@
+<!doctype html>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>html,body{margin:0;height:100%}iframe{border:0;width:100%;height:100%}</style>
+<iframe id="f"></iframe>
+<script>
+  const desktop = "https://app.powerbi.com/view?r=eyJrIjoiYWUyOGZlYzQtMzY0My00ZmZmLWJlNmQtODE5MjM1ODY0NTMxIiwidCI6ImEwNzc4YWFjLTAzZTctNDY1OC04NjljLTczNWRkMjQwNjQ2NyJ9";
+  const phone   = "https://app.powerbi.com/view?r=eyJrIjoiYWUyOGZlYzQtMzY0My00ZmZmLWJlNmQtODE5MjM1ODY0NTMxIiwidCI6ImEwNzc4YWFjLTAzZTctNDY1OC04NjljLTczNWRkMjQwNjQ2NyJ9&pageName=4a45877cf5bcbd6df9b1&navContentPaneEnabled=false";
+  document.getElementById("f").src = window.innerWidth < 768 ? phone : desktop;
+</script>
